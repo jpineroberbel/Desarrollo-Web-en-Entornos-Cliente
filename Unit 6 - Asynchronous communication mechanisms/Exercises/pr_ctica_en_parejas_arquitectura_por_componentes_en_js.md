@@ -1,7 +1,7 @@
 # Práctica en Parejas: Arquitectura por Componentes en JavaScript Puro
 
 ## 1. Objetivo
-Antes de trabajar con frameworks como Vue, vais a entrenar la mentalidad de **desarrollo basado en componentes** utilizando únicamente **JavaScript moderno (ES Modules)** y manipulación del DOM.
+Antes de trabajar con frameworks, vais a entrenar la mentalidad de **desarrollo basado en componentes** utilizando únicamente **JavaScript moderno (ES Modules)** y manipulación del DOM.
 
 El reto consiste en construir un **Configurador de Pedido de Periféricos** dividiendo la interfaz en piezas independientes, reutilizables y desacopladas que se comunican únicamente mediante **datos de entrada** y **funciones de aviso (*callbacks*)**.
 
